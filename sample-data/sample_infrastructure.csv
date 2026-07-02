@@ -1,0 +1,101 @@
+resource_id,resource_name,resource_type,owner,department,environment,project_status,cpu_usage,ram_usage,storage_usage,network_usage,monthly_cost,days_idle,dependency_count,cloud_provider
+res-vm-aws-001,prod-api-server-01,VM,alex.chen@enterprise.com,Engineering,Production,Active,68.5,72.4,55.0,450.2,350.0,0,14,AWS
+res-vm-aws-002,dev-sandbox-testing,VM,bob.jones@enterprise.com,Engineering,Development,Abandoned,0.8,2.1,10.0,0.05,150.0,42,0,AWS
+res-db-aws-003,prod-postgres-main,Database,db-team@enterprise.com,Data Platform,Production,Active,45.2,80.1,75.4,1200.5,1200.0,0,32,AWS
+res-db-aws-004,staging-postgres-replica,Database,db-team@enterprise.com,Data Platform,Staging,Active,1.5,12.0,60.0,5.2,450.0,22,2,AWS
+res-st-aws-005,temp-log-archive-2024,Storage,logs-admin@enterprise.com,Operations,Production,Completed,0.0,0.0,98.0,0.0,380.0,180,0,AWS
+res-vm-gcp-006,ml-training-gpu-node,VM,deep.learning@enterprise.com,R&D,Development,Active,92.4,95.0,85.0,850.0,980.0,2,3,GCP
+res-vm-gcp-007,legacy-migration-temp,VM,sarah.smith@enterprise.com,Engineering,Staging,Completed,0.1,0.5,12.0,0.0,180.0,65,0,GCP
+res-db-gcp-008,analytics-warehouse-replica,Database,analytics@enterprise.com,Business Intelligence,Production,Active,4.2,90.5,92.0,12.5,1450.0,14,1,GCP
+res-st-gcp-009,cold-assets-bucket,Storage,media-team@enterprise.com,Marketing,Production,Active,0.0,0.0,45.0,0.8,95.0,15,4,GCP
+res-lic-saas-010,salesforce-seat-unassigned-1,Software License,sales-ops@enterprise.com,Sales,Production,Active,0.0,0.0,0.0,0.0,150.0,95,0,SaaS
+res-lic-saas-011,salesforce-seat-unassigned-2,Software License,sales-ops@enterprise.com,Sales,Production,Active,0.0,0.0,0.0,0.0,150.0,110,0,SaaS
+res-vm-az-012,win-desktop-jumpbox-1,VM,it-support@enterprise.com,IT,Production,Active,4.5,8.2,30.0,1.2,95.0,18,0,Azure
+res-vm-az-013,win-desktop-jumpbox-2,VM,it-support@enterprise.com,IT,Production,Active,0.2,4.0,25.0,0.0,95.0,75,0,Azure
+res-db-az-014,customer-portal-sql-dev,Database,portal-dev@enterprise.com,Engineering,Development,Active,12.5,40.2,50.0,45.0,300.0,5,6,Azure
+res-st-az-015,vm-backup-snapshot-old,Storage,it-support@enterprise.com,IT,Production,Abandoned,0.0,0.0,100.0,0.0,220.0,120,0,Azure
+res-vm-aws-016,jenkins-build-agent-01,VM,ci-cd@enterprise.com,Engineering,Production,Active,35.0,45.0,40.0,320.0,180.0,0,5,AWS
+res-vm-aws-017,jenkins-build-agent-02,VM,ci-cd@enterprise.com,Engineering,Production,Active,1.2,2.0,40.0,1.5,180.0,28,1,AWS
+res-vm-aws-018,jenkins-build-agent-03,VM,ci-cd@enterprise.com,Engineering,Production,Abandoned,0.0,0.0,40.0,0.0,180.0,90,0,AWS
+res-db-aws-019,reporting-metrics-db,Database,metrics@enterprise.com,Operations,Production,Active,55.0,65.0,80.0,90.0,450.0,0,8,AWS
+res-st-aws-020,unattached-ebs-volume-99,Storage,orphan-resources@enterprise.com,Operations,Development,Abandoned,0.0,0.0,100.0,0.0,85.0,145,0,AWS
+res-st-aws-021,unattached-ebs-volume-100,Storage,orphan-resources@enterprise.com,Operations,Development,Abandoned,0.0,0.0,50.0,0.0,42.5,145,0,AWS
+res-st-aws-022,unattached-ebs-volume-101,Storage,orphan-resources@enterprise.com,Operations,Development,Abandoned,0.0,0.0,100.0,0.0,127.5,150,0,AWS
+res-lic-saas-023,jira-cloud-premium-seat-01,Software License,admin@enterprise.com,HR,Production,Active,0.0,0.0,0.0,0.0,20.0,45,0,SaaS
+res-lic-saas-024,jira-cloud-premium-seat-02,Software License,admin@enterprise.com,HR,Production,Active,0.0,0.0,0.0,0.0,20.0,60,0,SaaS
+res-lic-saas-025,jira-cloud-premium-seat-03,Software License,admin@enterprise.com,HR,Production,Active,0.0,0.0,0.0,0.0,20.0,120,0,SaaS
+res-vm-gcp-026,k8s-worker-node-1,VM,k8s-admin@enterprise.com,Platform,Production,Active,72.0,81.0,60.0,1100.0,450.0,0,45,GCP
+res-vm-gcp-027,k8s-worker-node-2,VM,k8s-admin@enterprise.com,Platform,Production,Active,68.0,79.0,60.0,980.0,450.0,0,45,GCP
+res-vm-gcp-028,k8s-worker-node-3,VM,k8s-admin@enterprise.com,Platform,Production,Active,4.2,15.0,60.0,8.2,450.0,30,45,GCP
+res-vm-gcp-029,k8s-worker-node-4,VM,k8s-admin@enterprise.com,Platform,Production,Abandoned,0.1,1.0,60.0,0.0,450.0,45,0,GCP
+res-db-gcp-030,customer-feedback-nosql,Database,marketing-tech@enterprise.com,Marketing,Production,Active,22.0,30.0,40.0,85.0,180.0,1,3,GCP
+res-st-gcp-031,marketing-videos-temp,Storage,marketing-tech@enterprise.com,Marketing,Staging,Completed,0.0,0.0,95.0,0.0,520.0,80,0,GCP
+res-lic-saas-032,zoom-pro-seat-unallocated,Software License,it-support@enterprise.com,IT,Production,Active,0.0,0.0,0.0,0.0,15.0,90,0,SaaS
+res-vm-az-033,sql-server-reporting,VM,finance-it@enterprise.com,Finance,Production,Active,15.0,85.0,90.0,22.0,650.0,10,3,Azure
+res-vm-az-034,finance-test-env-vm,VM,finance-it@enterprise.com,Finance,Development,Completed,0.0,0.0,10.0,0.0,90.0,110,0,Azure
+res-db-az-035,oracle-legacy-erp,Database,erp-team@enterprise.com,Finance,Production,Active,5.2,42.0,80.0,1.5,2450.0,35,1,Azure
+res-st-az-036,archive-tier-billing,Storage,finance-it@enterprise.com,Finance,Production,Active,0.0,0.0,90.0,0.1,150.0,12,5,Azure
+res-vm-aws-037,bi-tableau-server,VM,bi-team@enterprise.com,Business Intelligence,Production,Active,85.0,90.0,80.0,540.0,800.0,0,18,AWS
+res-vm-aws-038,bi-tableau-sandbox,VM,bi-team@enterprise.com,Business Intelligence,Development,Abandoned,0.5,1.2,30.0,0.1,350.0,56,0,AWS
+res-db-aws-039,bi-cache-redis,Database,bi-team@enterprise.com,Business Intelligence,Production,Active,8.0,92.0,10.0,45.0,120.0,14,2,AWS
+res-st-aws-040,bi-export-bucket,Storage,bi-team@enterprise.com,Business Intelligence,Production,Active,0.0,0.0,75.0,15.0,110.0,3,8,AWS
+res-lic-saas-041,github-enterprise-seat-1,Software License,admin@enterprise.com,Engineering,Production,Active,0.0,0.0,0.0,0.0,21.0,0,0,SaaS
+res-lic-saas-042,github-enterprise-seat-2,Software License,admin@enterprise.com,Engineering,Production,Active,0.0,0.0,0.0,0.0,21.0,0,0,SaaS
+res-lic-saas-043,github-enterprise-seat-3,Software License,admin@enterprise.com,Engineering,Production,Active,0.0,0.0,0.0,0.0,21.0,45,0,SaaS
+res-lic-saas-044,github-enterprise-seat-4,Software License,admin@enterprise.com,Engineering,Production,Active,0.0,0.0,0.0,0.0,21.0,120,0,SaaS
+res-lic-saas-045,github-enterprise-seat-5,Software License,admin@enterprise.com,Engineering,Production,Active,0.0,0.0,0.0,0.0,21.0,180,0,SaaS
+res-vm-gcp-046,bastion-host-us-east,VM,security-team@enterprise.com,Security,Production,Active,2.0,10.0,20.0,5.0,75.0,0,52,GCP
+res-vm-gcp-047,bastion-host-eu-west,VM,security-team@enterprise.com,Security,Production,Active,1.8,9.5,20.0,4.2,75.0,0,48,GCP
+res-vm-gcp-048,bastion-host-apac,VM,security-team@enterprise.com,Security,Production,Active,0.1,8.0,20.0,0.05,75.0,32,1,GCP
+res-vm-gcp-049,bastion-host-south-america,VM,security-team@enterprise.com,Security,Production,Abandoned,0.0,0.2,20.0,0.0,75.0,95,0,GCP
+res-db-gcp-050,audit-trail-sql,Database,security-team@enterprise.com,Security,Production,Active,12.0,25.0,90.0,10.0,280.0,0,15,GCP
+res-st-gcp-051,raw-telemetry-dump,Storage,iot-dev@enterprise.com,R&D,Development,Abandoned,0.0,0.0,95.0,0.0,850.0,150,0,GCP
+res-vm-aws-052,elastic-search-node-01,VM,search-dev@enterprise.com,Engineering,Production,Active,52.0,85.0,70.0,480.0,450.0,0,12,AWS
+res-vm-aws-053,elastic-search-node-02,VM,search-dev@enterprise.com,Engineering,Production,Active,48.0,82.0,70.0,410.0,450.0,0,12,AWS
+res-vm-aws-054,elastic-search-node-03,VM,search-dev@enterprise.com,Engineering,Production,Active,2.5,40.0,70.0,5.0,450.0,25,12,AWS
+res-vm-aws-055,elastic-search-dev-sandbox,VM,search-dev@enterprise.com,Engineering,Development,Completed,0.2,2.0,50.0,0.0,220.0,72,0,AWS
+res-db-aws-056,catalog-cache-redis,Database,search-dev@enterprise.com,Engineering,Production,Active,4.2,12.0,5.0,15.0,95.0,15,1,AWS
+res-st-aws-057,elastic-snapshots-bucket,Storage,search-dev@enterprise.com,Engineering,Production,Active,0.0,0.0,85.0,12.0,180.0,4,8,AWS
+res-lic-saas-058,figma-design-seat-01,Software License,design-team@enterprise.com,Product Design,Production,Active,0.0,0.0,0.0,0.0,75.0,0,0,SaaS
+res-lic-saas-059,figma-design-seat-02,Software License,design-team@enterprise.com,Product Design,Production,Active,0.0,0.0,0.0,0.0,75.0,2,0,SaaS
+res-lic-saas-060,figma-design-seat-03,Software License,design-team@enterprise.com,Product Design,Production,Active,0.0,0.0,0.0,0.0,75.0,45,0,SaaS
+res-lic-saas-061,figma-design-seat-04,Software License,design-team@enterprise.com,Product Design,Production,Active,0.0,0.0,0.0,0.0,75.0,115,0,SaaS
+res-vm-az-062,core-iis-web-server-1,VM,dotnet-team@enterprise.com,Engineering,Production,Active,42.0,55.0,40.0,180.0,195.0,0,10,Azure
+res-vm-az-063,core-iis-web-server-2,VM,dotnet-team@enterprise.com,Engineering,Production,Active,39.0,52.0,40.0,170.0,195.0,0,10,Azure
+res-vm-az-064,core-iis-web-server-test,VM,dotnet-team@enterprise.com,Engineering,Staging,Active,1.1,12.0,40.0,1.2,195.0,26,2,Azure
+res-vm-az-065,core-iis-web-server-junk,VM,dotnet-team@enterprise.com,Engineering,Development,Abandoned,0.0,0.8,40.0,0.0,195.0,140,0,Azure
+res-db-az-066,dotnet-session-state-redis,Database,dotnet-team@enterprise.com,Engineering,Production,Active,15.0,90.0,5.0,45.0,120.0,0,8,Azure
+res-st-az-067,iis-web-logs-2023,Storage,dotnet-team@enterprise.com,Engineering,Production,Completed,0.0,0.0,95.0,0.0,185.0,165,0,Azure
+res-vm-aws-068,auth-service-node-1,VM,security-team@enterprise.com,Engineering,Production,Active,22.0,35.0,15.0,125.0,85.0,0,24,AWS
+res-vm-aws-069,auth-service-node-2,VM,security-team@enterprise.com,Engineering,Production,Active,21.0,34.0,15.0,120.0,85.0,0,24,AWS
+res-vm-aws-070,auth-service-staging,VM,security-team@enterprise.com,Engineering,Staging,Active,4.2,15.0,15.0,2.5,85.0,18,4,AWS
+res-vm-aws-071,auth-service-dev,VM,security-team@enterprise.com,Engineering,Development,Completed,0.1,1.5,15.0,0.0,85.0,85,0,AWS
+res-db-aws-072,auth-user-store-aurora,Database,db-team@enterprise.com,Data Platform,Production,Active,32.0,75.0,60.0,520.0,1650.0,0,24,AWS
+res-st-aws-073,auth-backup-bucket,Storage,db-team@enterprise.com,Data Platform,Production,Active,0.0,0.0,90.0,18.0,450.0,1,24,AWS
+res-vm-gcp-074,scraping-node-heavy,VM,growth-hacking@enterprise.com,Marketing,Production,Active,95.0,88.0,80.0,4500.0,680.0,0,2,GCP
+res-vm-gcp-075,scraping-node-idle-1,VM,growth-hacking@enterprise.com,Marketing,Development,Abandoned,0.0,1.2,40.0,0.0,320.0,110,0,GCP
+res-vm-gcp-076,scraping-node-idle-2,VM,growth-hacking@enterprise.com,Marketing,Development,Abandoned,0.0,1.2,40.0,0.0,320.0,110,0,GCP
+res-vm-gcp-077,scraping-node-idle-3,VM,growth-hacking@enterprise.com,Marketing,Development,Abandoned,0.0,1.2,40.0,0.0,320.0,110,0,GCP
+res-db-gcp-078,scraping-cache-mongo,Database,growth-hacking@enterprise.com,Marketing,Development,Abandoned,0.2,5.0,90.0,0.0,450.0,110,0,GCP
+res-st-gcp-079,scraped-data-bucket-old,Storage,growth-hacking@enterprise.com,Marketing,Development,Abandoned,0.0,0.0,100.0,0.0,550.0,110,0,GCP
+res-lic-saas-080,slack-plus-seat-inactive-1,Software License,it-support@enterprise.com,IT,Production,Active,0.0,0.0,0.0,0.0,12.5,120,0,SaaS
+res-lic-saas-081,slack-plus-seat-inactive-2,Software License,it-support@enterprise.com,IT,Production,Active,0.0,0.0,0.0,0.0,12.5,150,0,SaaS
+res-lic-saas-082,slack-plus-seat-inactive-3,Software License,it-support@enterprise.com,IT,Production,Active,0.0,0.0,0.0,0.0,12.5,180,0,SaaS
+res-vm-az-083,kubernetes-master-node,VM,platform-team@enterprise.com,Platform,Production,Active,55.0,70.0,40.0,600.0,350.0,0,18,Azure
+res-vm-az-084,kubernetes-worker-temp,VM,platform-team@enterprise.com,Platform,Development,Completed,0.0,0.5,30.0,0.0,180.0,95,0,Azure
+res-db-az-085,k8s-etcd-cluster,Database,platform-team@enterprise.com,Platform,Production,Active,15.0,45.0,20.0,85.0,250.0,0,18,Azure
+res-st-az-086,k8s-pv-volume-orphaned-1,Storage,platform-team@enterprise.com,Platform,Development,Abandoned,0.0,0.0,100.0,0.0,150.0,130,0,Azure
+res-st-az-087,k8s-pv-volume-orphaned-2,Storage,platform-team@enterprise.com,Platform,Development,Abandoned,0.0,0.0,80.0,0.0,120.0,130,0,Azure
+res-vm-aws-088,video-transcoder-01,VM,media-team@enterprise.com,Marketing,Production,Active,75.0,60.0,40.0,1200.0,450.0,2,4,AWS
+res-vm-aws-089,video-transcoder-test,VM,media-team@enterprise.com,Marketing,Development,Completed,0.1,1.0,40.0,0.0,220.0,78,0,AWS
+res-db-aws-090,video-metadata-rds,Database,media-team@enterprise.com,Marketing,Production,Active,12.0,45.0,50.0,15.0,380.0,8,4,AWS
+res-st-aws-091,video-assets-raw-s3,Storage,media-team@enterprise.com,Marketing,Production,Active,0.0,0.0,95.0,800.0,2200.0,0,6,AWS
+res-st-aws-092,video-raw-archives-s3-old,Storage,media-team@enterprise.com,Marketing,Production,Abandoned,0.0,0.0,100.0,0.0,1450.0,185,0,AWS
+res-vm-gcp-093,analytics-spark-master,VM,data-sci@enterprise.com,Data Platform,Production,Active,45.0,80.0,30.0,450.0,250.0,0,12,GCP
+res-vm-gcp-094,analytics-spark-worker-1,VM,data-sci@enterprise.com,Data Platform,Production,Active,82.0,88.0,30.0,980.0,180.0,0,12,GCP
+res-vm-gcp-095,analytics-spark-worker-2,VM,data-sci@enterprise.com,Data Platform,Production,Active,2.1,15.0,30.0,4.5,180.0,24,12,GCP
+res-vm-gcp-096,analytics-spark-worker-3,VM,data-sci@enterprise.com,Data Platform,Production,Active,1.8,14.2,30.0,3.8,180.0,25,12,GCP
+res-vm-gcp-097,analytics-spark-worker-dev,VM,data-sci@enterprise.com,Data Platform,Development,Completed,0.0,0.8,30.0,0.0,180.0,88,0,GCP
+res-db-gcp-098,spark-history-server-db,Database,data-sci@enterprise.com,Data Platform,Production,Active,1.2,18.0,40.0,0.5,120.0,25,1,GCP
+res-st-gcp-099,spark-temp-scratch-space,Storage,data-sci@enterprise.com,Data Platform,Development,Abandoned,0.0,0.0,100.0,0.0,350.0,88,0,GCP
+res-lic-saas-100,datadog-seat-unused-1,Software License,ops-team@enterprise.com,Operations,Production,Active,0.0,0.0,0.0,0.0,95.0,150,0,SaaS
